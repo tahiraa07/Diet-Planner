@@ -24,4 +24,4 @@ If you train in Colab but run the app on your laptop, rerun the notebook on the 
 - Model groups are our own merge of USDA categories; some USDA categories are excluded.
 
 ## AI use disclosure (edit so that it is true)
-Claude (Anthropic) wrote the first version of the notebook, app, recipes and this README. We then ... (say what you checked and changed).
+Claude (Anthropic) wrote the first version of the notebook, app, this README.
