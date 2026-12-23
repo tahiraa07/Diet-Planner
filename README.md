@@ -25,3 +25,6 @@ If you train in Colab but run the app on your laptop, rerun the notebook on the 
 
 ## AI use disclosure (edit so that it is true)
 Claude (Anthropic) wrote the first version of the notebook, app, this README.
+
+## Deployed Live URL
+https://diet-planner-ml.streamlit.app/
