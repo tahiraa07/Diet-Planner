@@ -1,0 +1,5 @@
+model,cv_macro_f1,accuracy,precision,recall,test_macro_f1
+Baseline (majority),0.061,0.378,0.042,0.111,0.061
+Logistic Regression,0.825,0.903,0.875,0.859,0.866
+K-Nearest Neighbours,0.863,0.93,0.913,0.894,0.902
+Random Forest,0.895,0.939,0.925,0.911,0.917

@@ -1,0 +1,11 @@
+description,group,predicted,confidence,energy_kcal,protein_g,fat_g,carbs_g,water_g
+"Ice cream, soft serve, chocolate",Dairy and eggs,Sweets and snacks,0.9533333333333334,222.0,4.1,13.0,22.2,59.8
+"Breakfast bar, corn flake crust with fruit",Sweets and snacks,Grains and bakery,0.9166666666666666,376.0,4.4,7.5,72.8,14.5
+"Milk shakes, thick chocolate",Dairy and eggs,Sweets and snacks,0.88,119.0,3.05,2.7,21.15,72.2
+"Snacks, KELLOGG, KELLOGG'S RICE KRISPIES TREATS Squares",Sweets and snacks,Grains and bakery,0.8,417.0,3.4,9.0,80.5,5.9
+"Snacks, KELLOGG, KELLOGG'S Low Fat Granola Bar, Crunchy Almond/Brown Sugar",Sweets and snacks,Grains and bakery,0.7966666666666666,390.0,8.0,7.4,78.0,5.0
+"Snacks, beef sticks, smoked",Sweets and snacks,Meat and poultry,0.7433333333333333,550.0,21.5,49.6,5.4,19.1
+"Squash, winter, butternut, frozen, cooked, boiled, without salt",Vegetables,Fruits,0.7233333333333334,39.0,1.23,0.07,10.05,87.8
+"Avocados, raw, California",Fruits,Vegetables,0.6933333333333334,167.0,1.96,15.41,8.64,72.33
+"Eggplant, cooked, boiled, drained, without salt",Vegetables,Fruits,0.69,35.0,0.83,0.23,8.73,89.67
+"Snacks, KELLOGG, KELLOGG'S, NUTRI-GRAIN Cereal Bars, fruit",Sweets and snacks,Grains and bakery,0.69,365.0,4.22,8.67,67.61,16.7
